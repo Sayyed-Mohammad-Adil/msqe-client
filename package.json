@@ -1,0 +1,22 @@
+{
+  "name": "msqe-client",
+  "version": "1.0.3",
+  "description": "High-performance Node.js client library for the MSQE Message Queue Engine.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc"
+  },
+  "author": "Sayyed Mohammad Adil",
+  "license": "MIT",
+  "dependencies": {
+    "events": "^3.3.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.40",
+    "@types/ws": "^8.5.10",
+    "typescript": "^5.4.5"
+  }
+}
